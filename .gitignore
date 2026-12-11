@@ -1,0 +1,33 @@
+# Python Virtual Environments & Caches
+venv/
+**/venv/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyc
+
+# Frontend Build & Dependencies
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Model Weights & Checkpoints (>100 MB)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.whl
+pretrained/
+**/pretrained/
+
+# Generated Outputs & Environment Secrets
+outputs/
+**/outputs/
+.env
+.env.local
+**/.env
+**/.env.local
